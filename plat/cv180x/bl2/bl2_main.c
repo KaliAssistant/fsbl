@@ -25,8 +25,8 @@ int init_comm_info(int ret)
 	transfer_config_s.encode_buf_size = CVIMMAP_H26X_ENC_BUFF_SIZE;
 	transfer_config_s.dump_print_enable = RTOS_DUMP_PRINT_ENABLE;
 	transfer_config_s.dump_print_size_idx = RTOS_DUMP_PRINT_SZ_IDX;
-	transfer_config_s.image_type = RTOS_FAST_IMAGE_TYPE;
-	transfer_config_s.mcu_status = MCU_STATUS_NONOS_DONE;
+//	transfer_config_s.image_type = RTOS_FAST_IMAGE_TYPE;
+//	transfer_config_s.mcu_status = MCU_STATUS_NONOS_DONE;
 	for (int i = 0; i < transfer_config_s.conf_size; i++) {
 		checksum += ptr[i];
 	}

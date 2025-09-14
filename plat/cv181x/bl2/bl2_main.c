@@ -10,6 +10,7 @@ enum CHIP_CLK_MODE chip_clk_mode = CLK_ND;
 #ifdef RTOS_ENABLE_FREERTOS
 int init_comm_info(int ret)
 {
+#if 0
 	struct transfer_config_t *transfer_config = (struct transfer_config_t *)MAILBOX_FIELD;
 	struct transfer_config_t transfer_config_s;
 	unsigned char *ptr = (unsigned char *)&transfer_config_s;
@@ -35,7 +36,7 @@ int init_comm_info(int ret)
 
 	transfer_config_s.checksum = checksum;
 	memcpy(transfer_config, &transfer_config_s, sizeof(struct transfer_config_t));
-
+#endif
 	return ret;
 }
 #endif
